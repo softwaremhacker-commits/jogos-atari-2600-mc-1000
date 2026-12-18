@@ -56,10 +56,14 @@ máquina Z80 com vídeo MC6847 e som AY-3-8910.
 | `jungle-hunt/` | Jungle Hunt — cipós, rio com crocodilos, pedras e canibais | v1 |
 | `tapper/` | Tapper — cerveja nos 4 balcões, gorjetas e fases | v1 |
 | `moon-patrol/` | Moon Patrol — buggy lunar, crateras, tanques e OVNIs | v1 |
+| `stampede/` | Stampede — laçar o rebanho nas 4 pistas, caveiras no caminho | v1 |
+| `pole-position/` | Pole Position — classificação, câmbio baixo/alto e 4 voltas | v1 |
+| `california-games/` | California Games — skate, foot bag, surfe e BMX | v1 |
+| `atlantis/` | Atlantis — três canhões contra as esquadrilhas e o raio da morte | v1 |
 
 Placar do catálogo dos 100 principais do Atari 2600 (votação
 AtariAge; 105 títulos nas 100 primeiras posições por empates):
-**44 de 105 convertidos** (Space Invaders nas duas versões, CG6 e
+**48 de 105 convertidos** (Space Invaders nas duas versões, CG6 e
 RG6, como dois jogos distintos — o título conta uma vez).
 
 Cada pasta tem o fonte em C, o `build.sh`, os testes e um README com
