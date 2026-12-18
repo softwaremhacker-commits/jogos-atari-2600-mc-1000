@@ -20,6 +20,8 @@ máquina Z80 com vídeo MC6847 e som AY-3-8910.
 | `adventure/` | Adventure — reino de 20 salas, dragões, chaves e o cálice | v1 |
 | `missile-command/` | Missile Command — defesa das cidades, gráfico RG6/HGR | v1 |
 | `yars-revenge/` | Yars' Revenge — zona neutra, escudo, Qotile e canhão Zorlon | v1 |
+| `space-invaders-cg6/` | Space Invaders (CG6) — formação colorida, escudos e nave-mãe | v1 |
+| `space-invaders-rg6/` | Space Invaders (RG6) — formação larga em branco/preto, gráfico RG6/HGR | v1 |
 | `asteroids/` | Asteroids — nave, inércia, discos voadores, gráfico RG6/HGR | v1 |
 | `ms-pac-man/` | Ms. Pac-Man — 2 labirintos, 4 fantasmas, fruta bônus | v1 |
 | `kaboom/` | Kaboom! — aparar as bombas do bombardeiro com os baldes | v1 |
@@ -49,8 +51,8 @@ máquina Z80 com vídeo MC6847 e som AY-3-8910.
 
 Placar do catálogo dos 100 principais do Atari 2600 (votação
 AtariAge; 105 títulos nas 100 primeiras posições por empates):
-**36 de 105 convertidos** (Space Invaders convertido nas versões
-CG6 e RG6, aguardando a escolha do modo de vídeo para publicar).
+**36 de 105 convertidos** (Space Invaders nas duas versões, CG6 e
+RG6, como dois jogos distintos — o título conta uma vez).
 
 Cada pasta tem o fonte em C, o `build.sh`, os testes e um README com
 regras reproduzidas, controles, como carregar e limites declarados.
@@ -65,7 +67,8 @@ Release deste repositório.
   de jogo reinicializada na partida e placar espelhado nela.
 - Variante BASIC de reserva (`LOAD` + `RUN`) com o mesmo código.
 - Vídeo CG6 128×192 em 4 cores — ou RG6/HGR 256×192 em 2 cores
-  onde a resolução vale mais que a cor (Missile Command, Asteroids) —,
+  onde a resolução vale mais que a cor (Missile Command, Asteroids) —
+e, no Space Invaders, as duas versões como jogos distintos —,
   desenho incremental sem apagar a tela, temporização própria
   compensada pelo tempo real.
 - Teclado e joystick lidos direto da matriz pelo AY-3-8910; o modo
