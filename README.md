@@ -34,10 +34,14 @@ máquina Z80 com vídeo MC6847 e som AY-3-8910.
 | `frostbite/` | Frostbite — blocos de gelo, iglu e termômetro | v1 |
 | `seaquest/` | Seaquest — submarino, resgate de mergulhadores e oxigênio | v1 |
 | `megamania/` | Megamania — ondas de objetos absurdos e tiro guiável | v1 |
+| `centipede/` | Centipede — cogumelos, aranha, pulga e escorpião venenoso | v1 |
+| `dig-dug/` | Dig Dug — túneis, bomba de ar, pedras e legume bônus | v1 |
+| `circus-atari/` | Circus Atari — gangorra, palhaços e fileiras de balões | v1 |
+| `galaxian/` | Galaxian — formação, mergulhos e capitânia escoltada | v1 |
 
 Placar do catálogo dos 100 principais do Atari 2600 (votação
 AtariAge; 105 títulos nas 100 primeiras posições por empates):
-**24 de 105 convertidos** (Space Invaders convertido nas versões
+**28 de 105 convertidos** (Space Invaders convertido nas versões
 CG6 e RG6, aguardando a escolha do modo de vídeo para publicar).
 
 Cada pasta tem o fonte em C, o `build.sh`, os testes e um README com
