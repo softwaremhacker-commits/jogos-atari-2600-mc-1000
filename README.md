@@ -42,10 +42,14 @@ máquina Z80 com vídeo MC6847 e som AY-3-8910.
 | `combat/` | Combat — tanques com ricochete e aviões contra a IA | v1 |
 | `millipede/` | Millipede — cogumelos, flores, DDT e enxames de insetos | v1 |
 | `qbert/` | Q*bert — pirâmide isométrica, Coily e discos laterais | v1 |
+| `joust/` | Joust — cavaleiro em avestruz, justas por altura e ovos | v1 |
+| `jr-pac-man/` | Jr. Pac-Man — labirinto maior que a tela, rolagem e brinquedo | v1 |
+| `pac-man/` | Pac-Man — labirinto clássico, túnel e fruta sob a casa | v1 |
+| `beamrider/` | Beamrider — feixes em perspectiva, cota e torpedo na capitânia | v1 |
 
 Placar do catálogo dos 100 principais do Atari 2600 (votação
 AtariAge; 105 títulos nas 100 primeiras posições por empates):
-**32 de 105 convertidos** (Space Invaders convertido nas versões
+**36 de 105 convertidos** (Space Invaders convertido nas versões
 CG6 e RG6, aguardando a escolha do modo de vídeo para publicar).
 
 Cada pasta tem o fonte em C, o `build.sh`, os testes e um README com
