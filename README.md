@@ -52,10 +52,14 @@ máquina Z80 com vídeo MC6847 e som AY-3-8910.
 | `montezuma/` | Montezuma's Revenge — pirâmide de 16 salas, chaves coloridas e tocha | v1 |
 | `raiders/` | Raiders of the Lost Ark — expedição em 6 telas até a arca | v1 |
 | `pressure-cooker/` | Pressure Cooker — lanches nas esteiras contra o relógio | v1 |
+| `defender-ii/` | Defender II — portal, Inviso, bombers, pods e enxames | v1 |
+| `jungle-hunt/` | Jungle Hunt — cipós, rio com crocodilos, pedras e canibais | v1 |
+| `tapper/` | Tapper — cerveja nos 4 balcões, gorjetas e fases | v1 |
+| `moon-patrol/` | Moon Patrol — buggy lunar, crateras, tanques e OVNIs | v1 |
 
 Placar do catálogo dos 100 principais do Atari 2600 (votação
 AtariAge; 105 títulos nas 100 primeiras posições por empates):
-**40 de 105 convertidos** (Space Invaders nas duas versões, CG6 e
+**44 de 105 convertidos** (Space Invaders nas duas versões, CG6 e
 RG6, como dois jogos distintos — o título conta uma vez).
 
 Cada pasta tem o fonte em C, o `build.sh`, os testes e um README com
