@@ -38,10 +38,14 @@ máquina Z80 com vídeo MC6847 e som AY-3-8910.
 | `dig-dug/` | Dig Dug — túneis, bomba de ar, pedras e legume bônus | v1 |
 | `circus-atari/` | Circus Atari — gangorra, palhaços e fileiras de balões | v1 |
 | `galaxian/` | Galaxian — formação, mergulhos e capitânia escoltada | v1 |
+| `defender/` | Defender — mundo circular, radar, rapto e resgate de humanoides | v1 |
+| `combat/` | Combat — tanques com ricochete e aviões contra a IA | v1 |
+| `millipede/` | Millipede — cogumelos, flores, DDT e enxames de insetos | v1 |
+| `qbert/` | Q*bert — pirâmide isométrica, Coily e discos laterais | v1 |
 
 Placar do catálogo dos 100 principais do Atari 2600 (votação
 AtariAge; 105 títulos nas 100 primeiras posições por empates):
-**28 de 105 convertidos** (Space Invaders convertido nas versões
+**32 de 105 convertidos** (Space Invaders convertido nas versões
 CG6 e RG6, aguardando a escolha do modo de vídeo para publicar).
 
 Cada pasta tem o fonte em C, o `build.sh`, os testes e um README com
