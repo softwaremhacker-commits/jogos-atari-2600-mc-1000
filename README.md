@@ -30,10 +30,14 @@ máquina Z80 com vídeo MC6847 e som AY-3-8910.
 | `frogger/` | Frogger — trânsito, rio, troncos, tartarugas e 5 casas | v1 |
 | `phoenix/` | Phoenix — pássaros, asas que renascem e nave-mãe com escudo rotativo | v1 |
 | `super-breakout/` | Super Breakout — 4 modos: clássico, progressivo, duplo e cavidade | v1 |
+| `solaris/` | Solaris — mapa galáctico e voo pseudo-3D sobre o planeta | v1 |
+| `frostbite/` | Frostbite — blocos de gelo, iglu e termômetro | v1 |
+| `seaquest/` | Seaquest — submarino, resgate de mergulhadores e oxigênio | v1 |
+| `megamania/` | Megamania — ondas de objetos absurdos e tiro guiável | v1 |
 
 Placar do catálogo dos 100 principais do Atari 2600 (votação
 AtariAge; 105 títulos nas 100 primeiras posições por empates):
-**20 de 105 convertidos** (Space Invaders convertido nas versões
+**24 de 105 convertidos** (Space Invaders convertido nas versões
 CG6 e RG6, aguardando a escolha do modo de vídeo para publicar).
 
 Cada pasta tem o fonte em C, o `build.sh`, os testes e um README com
