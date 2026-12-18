@@ -26,10 +26,14 @@ máquina Z80 com vídeo MC6847 e som AY-3-8910.
 | `berzerk/` | Berzerk — salas de robôs, paredes eletrificadas e Evil Otto | v1 |
 | `warlords/` | Warlords — 4 castelos, escudo e bola de fogo (IA nos rivais) | v1 |
 | `demon-attack/` | Demon Attack — demônios que mergulham e se dividem, nave-mãe | v1 |
+| `keystone-kapers/` | Keystone Kapers — policial, ladrão, escadas rolantes e elevador | v1 |
+| `frogger/` | Frogger — trânsito, rio, troncos, tartarugas e 5 casas | v1 |
+| `phoenix/` | Phoenix — pássaros, asas que renascem e nave-mãe com escudo rotativo | v1 |
+| `super-breakout/` | Super Breakout — 4 modos: clássico, progressivo, duplo e cavidade | v1 |
 
 Placar do catálogo dos 100 principais do Atari 2600 (votação
 AtariAge; 105 títulos nas 100 primeiras posições por empates):
-**16 de 105 convertidos** (Space Invaders convertido nas versões
+**20 de 105 convertidos** (Space Invaders convertido nas versões
 CG6 e RG6, aguardando a escolha do modo de vídeo para publicar).
 
 Cada pasta tem o fonte em C, o `build.sh`, os testes e um README com
