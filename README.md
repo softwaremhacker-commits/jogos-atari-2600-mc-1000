@@ -60,10 +60,14 @@ máquina Z80 com vídeo MC6847 e som AY-3-8910.
 | `pole-position/` | Pole Position — classificação, câmbio baixo/alto e 4 voltas | v1 |
 | `california-games/` | California Games — skate, foot bag, surfe e BMX | v1 |
 | `atlantis/` | Atlantis — três canhões contra as esquadrilhas e o raio da morte | v1 |
+| `mario-bros/` | Mario Bros. — virar e chutar os bichos do esgoto, bloco POW | v1 |
+| `battlezone/` | Battlezone — tanque em primeira pessoa, gráfico RG6/HGR | v1 |
+| `donkey-kong/` | Donkey Kong — vigas com barris e tela dos rebites | v1 |
+| `haunted-house/` | Haunted House — mansão escura, fósforos e as 3 peças da urna | v1 |
 
 Placar do catálogo dos 100 principais do Atari 2600 (votação
 AtariAge; 105 títulos nas 100 primeiras posições por empates):
-**48 de 105 convertidos** (Space Invaders nas duas versões, CG6 e
+**52 de 105 convertidos** (Space Invaders nas duas versões, CG6 e
 RG6, como dois jogos distintos — o título conta uma vez).
 
 Cada pasta tem o fonte em C, o `build.sh`, os testes e um README com
