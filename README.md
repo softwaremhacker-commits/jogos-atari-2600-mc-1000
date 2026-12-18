@@ -15,6 +15,14 @@ máquina Z80 com vídeo MC6847 e som AY-3-8910.
 | `hero/` | H.E.R.O. — resgate nas cavernas, gráfico CG6 | v2 |
 | `river-raid/` | River Raid — avião sobre o rio, combustível e pontes | v1 |
 | `enduro/` | Enduro — corrida com cota diária e ciclo dia/noite/neve/neblina | v1 |
+| `pitfall/` | Pitfall! — selva, cipó, crocodilos e tesouros em 64 telas | v1 |
+| `pitfall2/` | Pitfall II: Lost Caverns — caverna, rio nadável, balões e checkpoints | v1 |
+| `adventure/` | Adventure — reino de 20 salas, dragões, chaves e o cálice | v1 |
+| `missile-command/` | Missile Command — defesa das cidades, gráfico RG6/HGR | v1 |
+
+Placar do catálogo dos 100 principais do Atari 2600 (votação
+AtariAge; 105 títulos nas 100 primeiras posições por empates):
+**8 de 105 convertidos**.
 
 Cada pasta tem o fonte em C, o `build.sh`, os testes e um README com
 regras reproduzidas, controles, como carregar e limites declarados.
@@ -28,8 +36,10 @@ Release deste repositório.
   carregamento por **TLOAD**, página de variáveis de sistema do modo
   de jogo reinicializada na partida e placar espelhado nela.
 - Variante BASIC de reserva (`LOAD` + `RUN`) com o mesmo código.
-- Vídeo CG6 128×192 em 4 cores, desenho incremental sem apagar a
-  tela, temporização própria compensada pelo tempo real.
+- Vídeo CG6 128×192 em 4 cores — ou RG6/HGR 256×192 em 2 cores
+  onde a resolução vale mais que a cor (Missile Command) —,
+  desenho incremental sem apagar a tela, temporização própria
+  compensada pelo tempo real.
 - Teclado e joystick lidos direto da matriz pelo AY-3-8910; o modo
   de entrada é escolhido por quem começa a partida (tecla ou fogo).
 - Tudo cabe na máquina base de 16 KB, sem expansão.
