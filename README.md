@@ -48,10 +48,14 @@ máquina Z80 com vídeo MC6847 e som AY-3-8910.
 | `jr-pac-man/` | Jr. Pac-Man — labirinto maior que a tela, rolagem e brinquedo | v1 |
 | `pac-man/` | Pac-Man — labirinto clássico, túnel e fruta sob a casa | v1 |
 | `beamrider/` | Beamrider — feixes em perspectiva, cota e torpedo na capitânia | v1 |
+| `cosmic-ark/` | Cosmic Ark — meteoros no espaço e resgate de criaturas no planeta | v1 |
+| `montezuma/` | Montezuma's Revenge — pirâmide de 16 salas, chaves coloridas e tocha | v1 |
+| `raiders/` | Raiders of the Lost Ark — expedição em 6 telas até a arca | v1 |
+| `pressure-cooker/` | Pressure Cooker — lanches nas esteiras contra o relógio | v1 |
 
 Placar do catálogo dos 100 principais do Atari 2600 (votação
 AtariAge; 105 títulos nas 100 primeiras posições por empates):
-**36 de 105 convertidos** (Space Invaders nas duas versões, CG6 e
+**40 de 105 convertidos** (Space Invaders nas duas versões, CG6 e
 RG6, como dois jogos distintos — o título conta uma vez).
 
 Cada pasta tem o fonte em C, o `build.sh`, os testes e um README com
