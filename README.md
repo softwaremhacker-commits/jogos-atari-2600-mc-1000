@@ -22,10 +22,14 @@ máquina Z80 com vídeo MC6847 e som AY-3-8910.
 | `yars-revenge/` | Yars' Revenge — zona neutra, escudo, Qotile e canhão Zorlon | v1 |
 | `asteroids/` | Asteroids — nave, inércia, discos voadores, gráfico RG6/HGR | v1 |
 | `ms-pac-man/` | Ms. Pac-Man — 2 labirintos, 4 fantasmas, fruta bônus | v1 |
+| `kaboom/` | Kaboom! — aparar as bombas do bombardeiro com os baldes | v1 |
+| `berzerk/` | Berzerk — salas de robôs, paredes eletrificadas e Evil Otto | v1 |
+| `warlords/` | Warlords — 4 castelos, escudo e bola de fogo (IA nos rivais) | v1 |
+| `demon-attack/` | Demon Attack — demônios que mergulham e se dividem, nave-mãe | v1 |
 
 Placar do catálogo dos 100 principais do Atari 2600 (votação
 AtariAge; 105 títulos nas 100 primeiras posições por empates):
-**12 de 105 convertidos** (Space Invaders convertido nas versões
+**16 de 105 convertidos** (Space Invaders convertido nas versões
 CG6 e RG6, aguardando a escolha do modo de vídeo para publicar).
 
 Cada pasta tem o fonte em C, o `build.sh`, os testes e um README com
