@@ -1,0 +1,44 @@
+# MC 1000 Software
+
+Jogos clássicos do Atari 2600 recriados do zero para o **CCE MC-1000**,
+por Marcelo Coelho Silva. Código, desenhos e sons são originais,
+inspirados na mecânica dos jogos originais — nenhum código ou gráfico
+dos cartuchos foi copiado. Um porte do Atari 2600 é uma reescrita:
+o 2600 roda código 6502 contra o TIA, enquanto o MC-1000 é uma
+máquina Z80 com vídeo MC6847 e som AY-3-8910.
+
+## Os jogos
+
+| Pasta | Jogo | Estado |
+|---|---|---|
+| `freeway/` | Freeway — a galinha atravessando a pista | v2, confirmado no MAME4droid |
+| `hero/` | H.E.R.O. — resgate nas cavernas, gráfico CG6 | v2 |
+| `river-raid/` | River Raid — avião sobre o rio, combustível e pontes | v1 |
+| `enduro/` | Enduro — corrida com cota diária e ciclo dia/noite/neve/neblina | v1 |
+
+Cada pasta tem o fonte em C, o `build.sh`, os testes e um README com
+regras reproduzidas, controles, como carregar e limites declarados.
+As fitas prontas (WAV/CAS) e as imagens de tela ficam nos anexos da
+Release deste repositório.
+
+## Como os jogos são feitos
+
+- **Modo de jogo (gaming mode) do MC-1000** como entrega principal:
+  compilação com z88dk, alvo `+mc1000`, `-subtype=gaming`,
+  carregamento por **TLOAD**, página de variáveis de sistema do modo
+  de jogo reinicializada na partida e placar espelhado nela.
+- Variante BASIC de reserva (`LOAD` + `RUN`) com o mesmo código.
+- Vídeo CG6 128×192 em 4 cores, desenho incremental sem apagar a
+  tela, temporização própria compensada pelo tempo real.
+- Teclado e joystick lidos direto da matriz pelo AY-3-8910; o modo
+  de entrada é escolhido por quem começa a partida (tecla ou fogo).
+- Tudo cabe na máquina base de 16 KB, sem expansão.
+
+## Como carregar (resumo)
+
+Copie o WAV do jogo para a pasta `roms` do MAME4droid, ao lado do
+`mc1000.zip`, inicie o MC-1000 vazio até o prompt `OK`, monte a fita
+em File Manager → Cassette, rebobine, digite `TLOAD` e aperte Play
+em Tape Control. A tela fica parada depois do `TLOAD` enquanto a
+máquina escuta a fita — isso é o esperado. Detalhes e a rota reserva
+`LOAD`/`RUN` estão no README de cada jogo.
