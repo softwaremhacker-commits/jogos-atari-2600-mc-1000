@@ -8,7 +8,7 @@ sons são originais — nenhuma ROM, código ou arte do original
 foi copiado. Sequência 02 do conjunto **Jogos PC 6001 -
 MC 1000**, pedido de Marcelo Coelho Silva.
 
-**Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.**
+**Preparado por Marcelo Coelho Silva.**
 
 Reaproveita o motor provado dos portes anteriores (Freeway,
 H.E.R.O., Pitfall!): modo de jogo do MC-1000, IRQ própria de

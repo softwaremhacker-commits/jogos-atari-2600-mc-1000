@@ -10,7 +10,7 @@
  * para preencher, com mosca bonus e jacare ocasional numa casa.
  * Nenhum codigo, grafico ou som do cartucho original foi copiado;
  * desenhos e sons sao originais, feitos para o MC-1000.
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  * Sequencia 02 do conjunto Jogos PC 6001 - MC 1000 (inspirado no
  * Frogger da Konami para o NEC PC-6001, de descricoes publicas).
  *
@@ -630,10 +630,10 @@ static void sfx_tick(int dt)
     }
 }
 
-/* ---------------- estado exposto (smoke test le pelo .map) --- */
+/* ---------------- estado exposto (smoke test le pelo.map) --- */
 int frog_x;                 /* pixel do canto esquerdo do sapo */
 int frog_x16;               /* idem em 1/16 de pixel (carregado) */
-int frog_row;               /* 0 casas ... 12 partida */
+int frog_row;               /* 0 casas... 12 partida */
 unsigned int score;
 int lives;
 int level;
