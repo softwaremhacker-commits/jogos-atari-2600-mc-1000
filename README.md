@@ -64,10 +64,62 @@ máquina Z80 com vídeo MC6847 e som AY-3-8910.
 | `battlezone/` | Battlezone — tanque em primeira pessoa, gráfico RG6/HGR | v1 |
 | `donkey-kong/` | Donkey Kong — vigas com barris e tela dos rebites | v1 |
 | `haunted-house/` | Haunted House — mansão escura, fósforos e as 3 peças da urna | v1 |
+| `dragonfire/` | Dragonfire — ponte do fosso e saque ao castelo do dragão | v1 |
+| `robot-tank/` | Robot Tank — esquadrões, clima, dia/noite e dano por sistema | v1 |
+| `crystal-castles/` | Crystal Castles — gemas, mel, chapéu mágico e a bruxa | v1 |
+| `empire-strikes-back/` | Star Wars: The Empire Strikes Back — snowspeeder contra os caminhantes | v1 |
+| `starmaster/` | StarMaster — mapa galáctico, warp e bases estelares | v1 |
+| `indy-500/` | Indy 500 — 5 pistas de cima contra a IA, gelo incluso | v1 |
+| `midnight-magic/` | Midnight Magic — pinball de dois andares com multiball | v1 |
+| `chopper-command/` | Chopper Command — helicóptero defendendo o comboio | v1 |
+| `breakout/` | Breakout — o clássico de 1978, duas paredes e cinco bolas | v1 |
+| `vanguard/` | Vanguard — túneis em vários sentidos e o chefão Gond | v1 |
+| `superman/` | Superman — bandidos, ponte e kriptonita na cidade | v1 |
+| `ice-hockey/` | Ice Hockey — 2 contra 2 no gelo contra a IA | v1 |
+| `video-pinball/` | Video Pinball — mesa única, spinner e letras A-T-A-R-I | v1 |
+| `mountain-king/` | Mountain King — chama guiada pela música, coroa e pico | v1 |
+| `solar-fox/` | Solar Fox — coletar as células solares sob as sentinelas | v1 |
+| `turmoil/` | Turmoil — corredor central e as 7 pistas de inimigos | v1 |
+| `spider-fighter/` | Spider Fighter — defender as frutas das aranhas | v1 |
+| `bmx-airmaster/` | BMX Airmaster — manobras no half-pipe contra o relógio | v1 |
+| `et/` | E.T. — achar as peças do telefone e chamar a nave | v1 |
+| `subterranea/` | Subterranea — mergulho na caverna com oxigênio limitado | v1 |
+| `decathlon/` | Decathlon — as 10 provas do atletismo | v1 |
+| `star-wars-arcade/` | Star Wars: The Arcade Game — caças, superfície e trincheira, gráfico RG6/HGR | v1 |
+| `bowling/` | Bowling — boliche de 10 pinos contra a IA, súmula oficial | v1 |
+| `dark-cavern/` | Dark Cavern — labirinto escuro, monstros e munição contada | v1 |
+| `tutankham/` | Tutankham — câmaras da tumba, chaves, portas e bomba-relâmpago | v1 |
+| `tron-deadly-discs/` | Tron: Deadly Discs — arena de discos e o reconhecedor | v1 |
+| `tunnel-runner/` | Tunnel Runner — labirinto em primeira pessoa fugindo dos Zots | v1 |
+| `bump-n-jump/` | Bump 'n' Jump — empurrar rivais e pular os vãos de água | v1 |
+| `dodge-em/` | Dodge 'Em — coletar os pontos fugindo dos carros contrários | v1 |
+| `fast-food/` | Fast Food — engolir as comidas e evitar os picles roxos | v1 |
+| `tennis/` | Tennis — tênis em perspectiva contra a IA, contagem oficial | v1 |
+| `wizard-of-wor/` | Wizard of Wor — labirinto, monstros invisíveis no radar e o mago | v1 |
+| `dragster/` | Dragster — arrancada de 402 m contra a IA, árvore e tacômetro | v1 |
+| `video-olympics/` | Video Olympics — cinco modalidades Pong contra a IA | v1 |
+| `adventures-of-tron/` | Adventures of Tron — andares, elevadores e bits de E/S | v1 |
+| `gravitar/` | Gravitar — planetas, gravidade e feixe trator, gráfico RG6/HGR | v1 |
+| `venture/` | Venture — câmaras do tesouro e o Hallmonster | v1 |
+| `barnstorming/` | Barnstorming — biplano atravessando os celeiros contra o relógio | v1 |
+| `frankensteins-monster/` | Frankenstein's Monster — selar o monstro com a parede de pedras | v1 |
+| `boxing/` | Boxing — boxe visto de cima contra a IA, nocaute aos 100 | v1 |
+| `fantastic-voyage/` | Fantastic Voyage — submarino na corrente sanguínea até o coração | v1 |
+| `star-raiders/` | Star Raiders — mapa galáctico, hiperespaço e bases estelares | v1 |
+| `popeye/` | Popeye — coletar corações, notas e letras HELP | v1 |
+| `night-driver/` | Night Driver — estrada noturna guiada pelos postes, gráfico RG6/HGR | v1 |
+| `private-eye/` | Private Eye — casos do detetive pela cidade | v1 |
+| `space-shuttle/` | Space Shuttle — a missão completa do ônibus espacial | v1 |
+| `fathom/` | Fathom — golfinho e gaivota libertando a sereia | v1 |
+| `ghostbusters/` | Ghostbusters — loja, mapa, direção e captura de fantasmas | v1 |
+| `kung-fu-master/` | Kung-Fu Master — os 5 andares do templo | v1 |
+| `laser-gates/` | Laser Gates — portas de laser e estações de reabastecimento | v1 |
+| `reactor/` | Reactor — empurrar as partículas contra as paredes do reator | v1 |
+| `spacemaster-x7/` | Spacemaster X-7 — derrubar o escudo e bombardear o núcleo | v1 |
 
 Placar do catálogo dos 100 principais do Atari 2600 (votação
 AtariAge; 105 títulos nas 100 primeiras posições por empates):
-**52 de 105 convertidos** (Space Invaders nas duas versões, CG6 e
+**104 de 105 convertidos** (Space Invaders nas duas versões, CG6 e
 RG6, como dois jogos distintos — o título conta uma vez).
 
 Cada pasta tem o fonte em C, o `build.sh`, os testes e um README com
