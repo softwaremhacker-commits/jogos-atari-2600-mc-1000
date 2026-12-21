@@ -5,11 +5,12 @@ por Marcelo Coelho Silva. Código, desenhos e sons são originais,
 inspirados na mecânica dos jogos originais — nenhum código ou gráfico
 dos cartuchos foi copiado. Um porte do Atari 2600 é uma reescrita:
 o 2600 roda código 6502 contra o TIA, enquanto o MC-1000 é uma
-máquina Z80 com vídeo MC6847 e som AY-3-8910. Única exceção de
-base: o Frogger (nº 17 do catálogo) é a conversão da edição do
-NEC PC-6001, do conjunto Jogos PC 6001 - MC 1000, mantida aqui
-por decisão de Marcelo Coelho Silva — a base está declarada no
-README da pasta `frogger/`.
+máquina Z80 com vídeo MC6847 e som AY-3-8910. O Frogger, nº 17
+do catálogo, era a conversão da edição do NEC PC-6001 e foi
+transferido em 20/12/2026, por decisão de Marcelo Coelho Silva,
+para o conjunto Jogos PC 6001 - MC 1000
+(`jogos-pc-6001-mc-1000`), onde estão os demais jogos dessa
+plataforma — por isso ele não consta mais da tabela abaixo.
 
 ## Os jogos
 
@@ -33,7 +34,6 @@ README da pasta `frogger/`.
 | `warlords/` | Warlords — 4 castelos, escudo e bola de fogo (IA nos rivais) | v1 |
 | `demon-attack/` | Demon Attack — demônios que mergulham e se dividem, nave-mãe | v1 |
 | `keystone-kapers/` | Keystone Kapers — policial, ladrão, escadas rolantes e elevador | v1 |
-| `frogger/` | Frogger — trânsito, rio, troncos, tartarugas e 5 casas (base: edição PC-6001) | v1 |
 | `phoenix/` | Phoenix — pássaros, asas que renascem e nave-mãe com escudo rotativo | v1 |
 | `super-breakout/` | Super Breakout — 4 modos: clássico, progressivo, duplo e cavidade | v1 |
 | `solaris/` | Solaris — mapa galáctico e voo pseudo-3D sobre o planeta | v1 |
@@ -125,9 +125,11 @@ README da pasta `frogger/`.
 
 Placar do catálogo dos 100 principais do Atari 2600 (votação
 AtariAge; 105 títulos nas 100 primeiras posições por empates):
-**105 de 105 convertidos — catálogo fechado** (Space Invaders e
-Maze Craze nas duas versões, CG6 e RG6, como jogos distintos —
-cada título conta uma vez).
+**104 de 105 títulos convertidos neste conjunto** — o nº 17,
+Frogger, foi transferido em 20/12/2026 para o conjunto
+Jogos PC 6001 - MC 1000, por ser conversão da edição PC-6001
+(Space Invaders e Maze Craze nas duas versões, CG6 e RG6, como
+jogos distintos — cada título conta uma vez).
 
 Cada pasta tem o fonte em C, o `build.sh`, os testes e um README com
 regras reproduzidas, controles, como carregar e limites declarados.
