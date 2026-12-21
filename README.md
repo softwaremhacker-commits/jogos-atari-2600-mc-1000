@@ -1,4 +1,4 @@
-# MC 1000 Software
+# Jogos Atari 2600 - MC 1000
 
 Jogos clássicos do Atari 2600 recriados do zero para o **CCE MC-1000**,
 por Marcelo Coelho Silva. Código, desenhos e sons são originais,
