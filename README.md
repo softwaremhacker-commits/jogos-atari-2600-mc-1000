@@ -5,7 +5,11 @@ por Marcelo Coelho Silva. Código, desenhos e sons são originais,
 inspirados na mecânica dos jogos originais — nenhum código ou gráfico
 dos cartuchos foi copiado. Um porte do Atari 2600 é uma reescrita:
 o 2600 roda código 6502 contra o TIA, enquanto o MC-1000 é uma
-máquina Z80 com vídeo MC6847 e som AY-3-8910.
+máquina Z80 com vídeo MC6847 e som AY-3-8910. Única exceção de
+base: o Frogger (nº 17 do catálogo) é a conversão da edição do
+NEC PC-6001, do conjunto Jogos PC 6001 - MC 1000, mantida aqui
+por decisão de Marcelo Coelho Silva — a base está declarada no
+README da pasta `frogger/`.
 
 ## Os jogos
 
@@ -29,7 +33,7 @@ máquina Z80 com vídeo MC6847 e som AY-3-8910.
 | `warlords/` | Warlords — 4 castelos, escudo e bola de fogo (IA nos rivais) | v1 |
 | `demon-attack/` | Demon Attack — demônios que mergulham e se dividem, nave-mãe | v1 |
 | `keystone-kapers/` | Keystone Kapers — policial, ladrão, escadas rolantes e elevador | v1 |
-| `frogger/` | Frogger — trânsito, rio, troncos, tartarugas e 5 casas | v1 |
+| `frogger/` | Frogger — trânsito, rio, troncos, tartarugas e 5 casas (base: edição PC-6001) | v1 |
 | `phoenix/` | Phoenix — pássaros, asas que renascem e nave-mãe com escudo rotativo | v1 |
 | `super-breakout/` | Super Breakout — 4 modos: clássico, progressivo, duplo e cavidade | v1 |
 | `solaris/` | Solaris — mapa galáctico e voo pseudo-3D sobre o planeta | v1 |
