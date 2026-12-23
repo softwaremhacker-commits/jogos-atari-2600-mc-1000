@@ -161,3 +161,5 @@ em File Manager → Cassette, rebobine, digite `TLOAD` e aperte Play
 em Tape Control. A tela fica parada depois do `TLOAD` enquanto a
 máquina escuta a fita — isso é o esperado. Detalhes e a rota reserva
 `LOAD`/`RUN` estão no README de cada jogo.
+
+Preparado por Marcelo Coelho Silva.
